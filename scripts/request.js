@@ -28,3 +28,18 @@ const fetchData = async (url, params) => {
   return data.results;
 };
 export { fetchData };
+
+// const API_URL2 = "https://gamerpower.com/api";
+
+// const getPowerURI = (url, params) => {
+//   return [url, params].join("?");
+// };
+// const fetchData2 = async (url, params) => {
+//   const response2 = await fetch(
+//     getPowerURI(API_URL2 + "/" + url, getQuery({ ...params })),
+//     { headers: { "Access-Control-Allow-Origin": "*" } },
+//   );
+//   const data = await response2.json();
+//   return data.results;
+// };
+// export { fetchData2 };
